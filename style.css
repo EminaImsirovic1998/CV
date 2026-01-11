@@ -1,0 +1,115 @@
+/* OSNOVNI STIL */
+* {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.main-wrapper {
+    width: 850px;
+    background-color: #155263; /* Boja "šupljina" između sekcija */
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    height: 150px;
+    background-color: #155263;
+    position: relative;
+    color: white;
+}
+
+.header h1 {
+    color: #ffc93c;
+    padding: 45px 0 0 50px;
+    font-size: 32px;
+}
+
+.header i {
+    position: absolute;
+    top: 105px;
+    font-size: 11px;
+    font-style: normal;
+}
+
+#phone { left: 50px; }
+#email { left: 200px; }
+#git { left: 450px; }
+.git { color: #e0fcff; text-decoration: none; }
+
+/* LAYOUT SEKCIJA */
+.section-block {
+    display: flex;
+    margin-bottom: 10px; /* Plava šupljina */
+}
+
+.left-col {
+    width: 580px;
+    background-color: #fff1a8; /* Svijetlo žuta */
+    padding: 25px;
+    color: #404969;
+}
+
+.right-col {
+    width: 260px;
+    background-color: #ffc93c; /* Narandžasta podloga desno */
+    margin-left: 10px;
+    padding: 25px 20px;
+    color: #404969;
+}
+
+/* NASLOVI I TEKST */
+h2 {
+    text-decoration: underline;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+    color: #155263;
+}
+
+h3 { margin: 10px 0 5px 0; font-size: 1.1em; }
+
+table { width: 100%; font-size: 14px; margin-bottom: 10px; }
+.year1 { text-align: right; vertical-align: top; font-size: 12px; padding-left: 10px; }
+
+.job-item { margin-bottom: 20px; }
+.job-list { list-style: circle; padding-left: 20px; font-size: 13px; line-height: 1.4; }
+.PersonalData li { margin-bottom: 10px; list-style: none; font-size: 13px; }
+
+.profile-text, .side-p { font-size: 13px; text-align: justify; line-height: 1.5; }
+
+/* PROGRESS BAR */
+.back {
+    width: 150px;
+    background-color: #453c38;
+    height: 15px;
+}
+
+.back div {
+    background-color: #f66e00;
+    height: 100%;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+    line-height: 15px;
+}
+
+hr { border: 0.5px solid #404969; margin: 12px 0; opacity: 0.3; }
+
+/* --- MOBILE RESPONSIVE --- */
+@media (max-width: 850px) {
+    body { padding: 0; }
+    .main-wrapper { width: 100%; }
+    .header { height: auto; padding: 30px 20px; }
+    .header h1 { padding: 0; text-align: center; }
+    .header i { position: static; display: block; margin: 10px 0; text-align: center; }
+    .section-block { flex-direction: column; margin-bottom: 5px; }
+    .left-col, .right-col { width: 100% !important; margin-left: 0; }
+    .right-col { border-top: 5px solid #155263; }
+    .back { width: 100%; }
+}
